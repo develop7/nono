@@ -1,7 +1,10 @@
 /target
+.direnv/
 .vscode/
 .idea/
 .DS_Store
+result
+result-*
 
 # Claude state and config
 .claude/

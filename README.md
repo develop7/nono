@@ -112,6 +112,24 @@ Also available as [Python](https://github.com/always-further/nono-py) , [TypeScr
 
 See the [full documentation](https://docs.nono.sh) for details and configuration.
 
+## Development with Nix
+
+If you use Nix with flakes, this repo includes a reproducible toolchain and checks.
+
+```bash
+# Enter the development shell (Rust toolchain + cbindgen + pkg-config + dbus)
+nix develop
+
+# Build the default package (nono CLI)
+nix build
+
+# Build C FFI package
+nix build .#nono-ffi
+
+# Run all flake checks (fmt, clippy, tests, builds)
+nix flake check
+```
+
 ## Contributing
 
 We encourage using AI tools to contribute. However, you must understand and carefully review any AI-generated code before submitting. Security is paramount. If you don't understand how a change works, ask in [Discord](https://discord.gg/pPcjYzGvbS) first.
